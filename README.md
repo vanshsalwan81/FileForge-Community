@@ -104,27 +104,6 @@ FileForge Community is free to use. The app includes an optional **Support us** 
 
 Review `app/src/main/AndroidManifest.xml` and the source code when assessing permissions and privacy for a release.
 
-## Build
-
-1. Open the project folder in Android Studio.
-2. Allow Gradle Sync to complete.
-3. Select the `communityDebug` or `communityRelease` build variant, if available.
-4. Build and install the debug APK on a test device.
-5. Configure your own release signing key before creating a release APK or AAB.
-
-Do not commit signing keys, passwords, local SDK paths, or other secrets to GitHub.
-
-## Recommended pre-release testing
-
-- Test PNG, JPG and WEBP conversion with small and large images.
-- Test each Image Toolkit operation and compare the exported copy with the original.
-- Test audio extraction, WAV conversion and MP4 conversion using several source formats.
-- Test ZIP creation and extraction, including malformed or unusually large archives.
-- Test PDF image creation, merge, split, rotate-all and re-save.
-- Test PDF page deletion, reordering, selected-page rotation and watermarking.
-- Test batch processing at and below the documented file-count and size limits.
-- Test the Support us button and confirm the Razorpay page identifies the intended recipient. Verify any test contribution in the Razorpay dashboard before public release.
-- Test on more than one Android version/device if possible.
 
 ## Licensing
 
@@ -134,6 +113,12 @@ PdfBox-Android is identified as Apache-2.0 in the project. Preserve its licence 
 
 See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) and the `LICENSES/` directory. Do not assume that the app as a whole has a settled licence until the project licence and all dependency obligations have been reviewed.
 
-## Current development status
+## RELEASES !
 
-This is the current Community feature snapshot, including the separate Image Toolkit 2.0 and PDF Toolkit 2.0 destinations and the optional Razorpay support link. The archive itself should be built and tested in Android Studio; ZIP integrity alone does not establish that the Android project compiles or that every feature works on every device.
+Download and Test our APKs in your Android devices . It is fully off-line and Free ! 
+
+"It Has No virus or Malware" . 
+
+Thanks ! 
+
+-Vansh Salwan
