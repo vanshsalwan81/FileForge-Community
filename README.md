@@ -113,7 +113,7 @@ PdfBox-Android is identified as Apache-2.0 in the project. Preserve its licence 
 
 See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) and the `LICENSES/` directory. Do not assume that the app as a whole has a settled licence until the project licence and all dependency obligations have been reviewed.
 
-## RELEASES !
+## RELEASES 
 
 Download and Test our APKs in your Android devices . It is fully off-line and Free ! 
 
@@ -122,3 +122,7 @@ Download and Test our APKs in your Android devices . It is fully off-line and Fr
 Thanks ! 
 
 -Vansh Salwan
+
+ERRORS YET TO BE FIXED :- 
+
+Video to Mp3 conversion is showing an Error which is yet to be fixed ! but evrything is working fine.
